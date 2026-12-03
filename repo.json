@@ -33,6 +33,68 @@
       "changelog": "Cá nhân hoá hình nền iPhone.",
       "featured": false,
       "isPrivate": false
+    },
+    {
+      "identifier": "messi",
+      "kind": "wallpaper",
+      "name": "Messi",
+      "author": "NOTHING",
+      "version": "1.0.0",
+      "summary": "Hình nền Messi.tendies",
+      "description": "Hình nền Messi.tendies.\nHỗ trợ PosterBoard trên iOS.",
+      "category": "Wallpaper",
+      "tags": [
+        "Wallpaper"
+      ],
+      "icon": "assets/Messi.png",
+      "screenshots": [
+        "assets/Messi.png"
+      ],
+      "download": "packages/Messi.tendies",
+      "sha256": "fa64f06103d99ec67e7ef47984d96920e7148355a3cb910aaf9881fa45aec0bc",
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "18.7.1"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.6.1"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false
+    },
+    {
+      "identifier": "ronaldo",
+      "kind": "wallpaper",
+      "name": "Ronaldo",
+      "author": "NOTHING",
+      "version": "1.0.0",
+      "summary": "Hình nền Ronaldo.tendies",
+      "description": "Hình nền Ronaldo.tendies.\nHỗ trợ PosterBoard trên iOS.",
+      "category": "Wallpaper",
+      "tags": [
+        "Wallpaper"
+      ],
+      "icon": "assets/Ronaldo.png",
+      "screenshots": [
+        "assets/Ronaldo.png"
+      ],
+      "download": "packages/Ronaldo.tendies",
+      "sha256": "fec52bbde1d61e7975f8e1404ce63b91b47207b850af8850934f8735b54135b8",
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "18.7.1"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.6.1"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false
     }
   ]
 }
