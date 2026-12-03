@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "name": "3105nothing",
+  "description": "Kho hình nền .tendies cá nhân cho app 3105.\nCập nhật dần theo thời gian.",
+  "author": "Ten_Cua_Ban",
+  "accentColor": "#0A84FF",
+  "icon": "assets/icon.png",
+  "packages": [
+    {
+      "name": "Demo Wallpaper",
+      "kind": "wallpaper",
+      "version": "1.0.0",
+      "author": "Ten_Cua_Ban",
+      "description": "Hình nền mẫu demo.tendies.\nHỗ trợ PosterBoard trên iOS.",
+      "changelog": "Phiên bản đầu tiên.",
+      "minIOS": "17.0",
+      "maxIOS": "18.x",
+      "icon": "assets/icon.png",
+      "screenshots": [
+        "assets/demo-preview.png"
+      ],
+      "url": "packages/demo.tendies",
+      "size": 0,
+      "sha256": "DIEN_MA_SHA256_CUA_DEMO_TENDIES"
+    }
+  ]
+}
