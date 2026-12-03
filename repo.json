@@ -95,6 +95,37 @@
       ],
       "featured": false,
       "isPrivate": false
+    },
+    {
+      "identifier": "pumiv2",
+      "kind": "wallpaper",
+      "name": "Pumiv2",
+      "author": "NOTHING",
+      "version": "1.0.0",
+      "summary": "Hình nền pumiv2.tendies",
+      "description": "Hình nền pumiv2.tendies.\nHỗ trợ PosterBoard trên iOS.",
+      "category": "Wallpaper",
+      "tags": [
+        "Wallpaper"
+      ],
+      "icon": "assets/pumiv2.png",
+      "screenshots": [
+        "assets/pumiv2.png"
+      ],
+      "download": "packages/pumiv2.tendies",
+      "sha256": "c75dd167602c2ff3b503d22b53e94dc70516394f4e38e8e5188c615dac248fff",
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "18.7.1"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.6.1"
+        }
+      ],
+      "featured": false,
+      "isPrivate": false
     }
   ]
 }
