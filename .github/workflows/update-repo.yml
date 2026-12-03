@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "packages/**"
+      - "assets/**"
       - "repo.json"
   workflow_dispatch:
 
@@ -25,7 +26,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Update size and SHA-256 in repo.json
+      - name: Update sha256 and previews in repo.json
         run: python3 scripts/update_repo.py
 
       - name: Commit updated repo.json
@@ -34,6 +35,6 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet repo.json; then
             git add repo.json
-            git commit -m "chore: update size and sha256 [skip ci]"
+            git commit -m "chore: update repo.json [skip ci]"
             git push
           fi
