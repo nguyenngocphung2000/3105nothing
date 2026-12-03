@@ -1,27 +1,42 @@
 {
   "schemaVersion": 1,
+  "identifier": "com.nguyenngocphung2000.3105nothing",
   "name": "3105nothing",
   "description": "Kho hình nền .tendies cá nhân cho app 3105.\nCập nhật dần theo thời gian.",
-  "author": "Ten_Cua_Ban",
   "accentColor": "#0A84FF",
   "icon": "assets/icon.png",
   "packages": [
     {
-      "name": "Pumi",
+      "identifier": "pumi",
       "kind": "wallpaper",
-      "version": "1.0.0",
+      "name": "Pumi",
       "author": "NOTHING",
+      "version": "1.0.0",
+      "summary": "Hình nền pumi.tendies",
       "description": "Hình nền pumi.tendies.\nHỗ trợ PosterBoard trên iOS.",
-      "changelog": "Cá nhân hoá hình nền iphone.",
-      "minIOS": "17.0",
-      "maxIOS": "18.x",
-      "icon": "assets/icon.png",
+      "category": "Wallpaper",
+      "tags": [
+        "Wallpaper"
+      ],
+      "icon": "assets/pumi.PNG",
       "screenshots": [
         "assets/pumi.png"
       ],
-      "url": "packages/pumi.tendies",
-      "size": 4007901,
-      "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b"
+      "download": "packages/pumi.tendies",
+      "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b",
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "18.7.1"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.6.1"
+        }
+      ],
+      "changelog": "Cá nhân hoá hình nền iPhone.",
+      "featured": false,
+      "isPrivate": false
     }
   ]
 }
