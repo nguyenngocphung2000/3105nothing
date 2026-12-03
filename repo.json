@@ -37,6 +37,18 @@
       "changelog": "Cá nhân hoá hình nền iPhone.",
       "featured": false,
       "isPrivate": false
+    },
+    {
+      "name": "Pumi",
+      "kind": "wallpaper",
+      "version": "1.0.0",
+      "author": "3105nothing",
+      "description": "Wallpaper pumi.tendies",
+      "icon": "assets/icon.png",
+      "screenshots": [],
+      "url": "packages/pumi.tendies",
+      "size": 4007901,
+      "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b"
     }
   ]
 }
