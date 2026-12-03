@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "identifier": "com.nguyenngocphung2000.3105nothing",
-  "name": "3105nothing",
-  "description": "Kho hình nền .tendies cá nhân cho app 3105.\nCập nhật dần theo thời gian.",
+  "name": "Kho của NOTHING",
+  "description": "Kho hình nền  cá nhân của Phụng.\nCập nhật dần theo thời gian.",
   "accentColor": "#0A84FF",
   "icon": "assets/icon.png",
   "packages": [
@@ -18,17 +18,14 @@
       "tags": [
         "Wallpaper"
       ],
-      "icon": "assets/pumi.PNG",
+      "icon": "assets/pumi.png",
       "screenshots": [
         "assets/pumi.png"
       ],
       "download": "packages/pumi.tendies",
       "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b",
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
+      
         {
           "minimum": "26.0",
           "maximum": "26.6.1"
