@@ -1,0 +1,39 @@
+name: Auto Update repo.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "packages/**"
+      - "repo.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-repo:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Update size and SHA-256 in repo.json
+        run: python3 scripts/update_repo.py
+
+      - name: Commit updated repo.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet repo.json; then
+            git add repo.json
+            git commit -m "chore: update size and sha256 [skip ci]"
+            git push
+          fi
