@@ -25,7 +25,6 @@
       "download": "packages/pumi.tendies",
       "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b",
       "supportedOS": [
-      
         {
           "minimum": "26.0",
           "maximum": "26.6.1"
