@@ -7,21 +7,21 @@
   "icon": "assets/icon.png",
   "packages": [
     {
-      "name": "Demo Wallpaper",
+      "name": "Pumi",
       "kind": "wallpaper",
       "version": "1.0.0",
       "author": "Ten_Cua_Ban",
-      "description": "Hình nền mẫu demo.tendies.\nHỗ trợ PosterBoard trên iOS.",
+      "description": "Hình nền pumi.tendies.\nHỗ trợ PosterBoard trên iOS.",
       "changelog": "Phiên bản đầu tiên.",
       "minIOS": "17.0",
       "maxIOS": "18.x",
       "icon": "assets/icon.png",
       "screenshots": [
-        "assets/demo-preview.png"
+        "assets/pumi.png"
       ],
-      "url": "packages/demo.tendies",
+      "url": "packages/pumi.tendies",
       "size": 0,
-      "sha256": "DIEN_MA_SHA256_CUA_DEMO_TENDIES"
+      "sha256": ""
     }
   ]
 }
