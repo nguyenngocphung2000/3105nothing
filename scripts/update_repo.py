@@ -9,8 +9,8 @@ ASSETS_DIR = Path("assets")
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 
 DEFAULT_SUPPORTED_OS = [
-    {"minimum": "17.0", "maximum": "18.7.1"},
-    {"minimum": "26.0", "maximum": "26.6.1"},
+    {"minimum": "26.0.0", "maximum": "26.9.9"},
+    {"minimum": "27.0.0", "maximum": "27.2.1"},
 ]
 
 def file_sha256(path: Path) -> str:
@@ -75,7 +75,7 @@ def main() -> None:
                     "author": "NOTHING",
                     "version": "1.0.0",
                     "summary": f"Hình nền {tendies.name}",
-                    "description": f"Hình nền {tendies.name}.\nHỗ trợ PosterBoard trên iOS.",
+                    "description": f"Hình nền {tendies.name}.\nTelegram: @nothing3272",
                     "category": "Wallpaper",
                     "tags": ["Wallpaper"],
                     "icon": previews[0] if previews else data.get("icon", "assets/icon.png"),
