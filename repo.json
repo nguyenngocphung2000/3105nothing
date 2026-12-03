@@ -23,7 +23,7 @@
         "assets/pumi.png"
       ],
       "download": "packages/pumi.tendies",
-      "sha256": "9e5d8c2f0b53b500bec62a5ea68384ed29524c19ccee71f9e1b640d30e43f78b",
+      "sha256": "c75dd167602c2ff3b503d22b53e94dc70516394f4e38e8e5188c615dac248fff",
       "supportedOS": [
         {
           "minimum": "26.0",
